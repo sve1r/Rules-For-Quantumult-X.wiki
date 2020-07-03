@@ -27,7 +27,7 @@
 
 <p align="center">
   <a href="https://github.com/sve1r/Rules-For-Quantumult-X/">
-    <img src="images/logo.png" alt="Logo" width="160" height="160">
+    <img src="https://github.com/sve1r/Rules-For-Quantumult-X/blob/develop/images/logo.png?raw=true" alt="Logo" width="160" height="160">
   </a>
 
   <h3 align="center">Rules For Quantumult X</h3>
